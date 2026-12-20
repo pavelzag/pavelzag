@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**pavelzag/pavelzag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+  pavelzag@github  ::  Carbon Based Agent v4.0.1
+  Software Engineer / DevOps / Security Expert  |  zsh  |  VSCode
 
-Here are some ideas to get you started:
+  TypeScript [|||||||||||||||||||||||||||   ]  90%
+  Python     [||||||||||||||||||||||||      ]  80%
+  Go         [||||||||||||||||||            ]  60%
+  Caffeine   [||||||||||||||||||||||||||||||] 100%
+  Hydration  [||||||||||||||||||||||||||||||] 100%
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    PID USER      CPU%  MEM%  COMMAND
+   0001 pavelzag  42.0  18.1  watchmen
+   0002 pavelzag  31.5  12.4  emanc.io
+   0003 pavelzag  17.2   9.8  dj-assist
+   0004 pavelzag   9.3   6.0  some-other-shit
+   0005 pavelzag   0.0   0.1  zsh  (VSCode attached)
+
+  F1 Help   F6 Ask me about: Beatmatching, best cuisine in SE Asia   F10 Quit
+```
+
+</div>
