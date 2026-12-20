@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>pavelzag · README upgrade options</title>
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--line:#30363d;--fg:#e6edf3;--mute:#8b949e;--green:#3fb950;--blue:#58a6ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+header,main,.tabs{max-width:960px;margin:auto;padding:0 24px}
+header{padding-top:36px}h1{margin:0 0 6px;font-size:26px}
+.meta{color:var(--mute);margin:0 0 14px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.tabs button{background:var(--panel);color:var(--fg);border:1px solid var(--line);padding:8px 14px;border-radius:8px;cursor:pointer;font:inherit}
+.tabs button.on{border-color:var(--blue);color:var(--blue)}
+main{margin:16px auto 60px}
+.v{display:none}.v.on{display:block}
+.warn{background:#2d2208;border:1px solid #6b5313;border-radius:8px;padding:10px 14px;font-size:14px;margin:0 0 14px;color:#f0d98c}
+.frame{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.bar{background:var(--panel);padding:8px 14px;border-bottom:1px solid var(--line);color:var(--mute);font-size:13px;display:flex;justify-content:space-between;align-items:center}
+.copy{background:var(--green);color:#04260f;border:0;padding:5px 12px;border-radius:6px;cursor:pointer;font-weight:600}
+.gh{padding:26px;background:var(--bg);color:var(--fg)}
+.gh pre{background:#161b22;border-radius:6px;padding:16px;margin:0 0 16px;overflow:auto;font:12.5px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#e6edf3}
+.gh h2{font-size:20px;border-bottom:1px solid var(--line);padding-bottom:6px;margin:22px 0 12px}
+.gh a{color:var(--blue);text-decoration:none}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.badge{background:#161b22;color:#fff;font:700 11px/1 Verdana,sans-serif;letter-spacing:.5px;padding:10px 14px;border-radius:3px;display:inline-flex;gap:7px;align-items:center;text-transform:uppercase}
+.badge:before{content:"●";color:var(--green);font-size:9px}
+table{border-collapse:collapse;width:100%;margin:0 0 16px}
+th,td{border:1px solid var(--line);padding:6px 12px;text-align:left}
+th{background:#161b22}tr:nth-child(even) td{background:#0d1117}
+.typing{font:14px ui-monospace,Menlo,monospace;color:var(--green);margin:0 0 14px}
+.typing:after{content:"█";animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 16px}
+.card{background:#0d1117;border:1px solid var(--line);border-radius:8px;padding:14px;font-size:13px}
+.card h4{margin:0 0 8px;color:var(--blue);font-size:14px}
+.card .row{display:flex;justify-content:space-between;padding:2px 0}
+.lang{height:8px;border-radius:4px;overflow:hidden;display:flex;margin:6px 0}
+.lang i{display:block}
+details{margin-top:12px}summary{cursor:pointer;color:var(--blue)}
+pre.src{background:#010409;border:1px solid var(--line);border-radius:8px;padding:14px;overflow:auto;font-size:12.5px;max-height:400px}
+@media(max-width:600px){.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Upgrading pavelzag's README: 3 options</h1>
+  <p class="meta">Each one keeps your htop block. <b>Why links go outside it:</b> GitHub doesn't make URLs clickable inside code blocks and doesn't colour them, so links live in badges and tables right below.</p>
+</header>
+<div class="tabs" id="tabs"></div>
+<main id="main"></main>
+
+<!-- ===== shared htop block ===== -->
+<script type="text/plain" id="htop">
+ TS [|||||||||||||||||||||||||||| 90.0%]  pavelzag@github
+ Py [|||||||||||||||||||||||||||  80.0%]  Carbon Based Agent v4.0.1
+ Go [||||||||||||||||||||         60.0%]  Role:   SWE / DevOps / Security
+ Mem[||||||||||||||||||||||||||||100.0%]  Shell:  zsh   Editor: VSCode
+ Hyd[||||||||||||||||||||||||||||100.0%]  Langs:  TypeScript, Python, Go
+
+  PID USER      S  CPU% MEM%   TIME+  COMMAND
+    1 pavelzag  R  42.0 18.1 30y05:12  watchmen
+    2 pavelzag  R  31.5 12.4 02y11:48  emanc.io
+    3 pavelzag  R  17.2  9.8 01y03:07  dj-assist
+    4 pavelzag  S   9.3  6.0 00y00:42  some-other-shit
+    5 pavelzag  S   0.3  0.1 30y00:01  zsh  (VSCode attached)
+    6 pavelzag  S   0.0  0.0 00y00:00  ask-me --about beatmatching, SE-Asia-food
+
+F1Help  F2Setup  F3Search  F4Filter  F5Tree  F6SortBy  F9Kill  F10Quit
+</script>
+
+<!-- ===== OPTION 1 ===== -->
+<script type="text/plain" id="m1" data-name="1 · htop + link badges" data-desc="Smallest change: a row of dark pill badges under the htop block. Clean, one glance, every link clickable.">
+```text
+@@HTOP@@
+```
+
+[![Website](https://img.shields.io/badge/pavelzagalsky.com-161b22?style=for-the-badge&logo=googlechrome&logoColor=3fb950)](https://pavelzagalsky.com)
+[![Watchmen](https://img.shields.io/badge/watchmen-161b22?style=for-the-badge&logo=eye&logoColor=3fb950)](https://TODO-watchmen-url)
+[![TheInsite](https://img.shields.io/badge/theinsite-161b22?style=for-the-badge&logo=readthedocs&logoColor=3fb950)](https://TODO-theinsite-url)
+[![Emanc.io](https://img.shields.io/badge/emanc.io-161b22?style=for-the-badge&logo=firefoxbrowser&logoColor=3fb950)](https://emanc.io)
+[![LinkedIn](https://img.shields.io/badge/linkedin-161b22?style=for-the-badge&logo=linkedin&logoColor=3fb950)](https://linkedin.com/in/TODO)
+</script>
+
+<!-- ===== OPTION 2 ===== -->
+<script type="text/plain" id="m2" data-name="2 · htop + project table" data-desc="Same as 1, plus a '$ ls ~/projects' section: a table with a one-line description per project. Best for explaining what each thing is.">
+```text
+@@HTOP@@
+```
+
+[![Website](https://img.shields.io/badge/pavelzagalsky.com-161b22?style=for-the-badge&logo=googlechrome&logoColor=3fb950)](https://pavelzagalsky.com)
+[![LinkedIn](https://img.shields.io/badge/linkedin-161b22?style=for-the-badge&logo=linkedin&logoColor=3fb950)](https://linkedin.com/in/TODO)
+
+## `$ ls ~/projects`
+
+| Process | What it does | Link |
+|---|---|---|
+| **watchmen** | TODO one-line description | [watchmen →](https://TODO-watchmen-url) |
+| **theinsite** | TODO one-line description | [theinsite →](https://TODO-theinsite-url) |
+| **emanc.io** | TODO one-line description | [emanc.io →](https://emanc.io) |
+| **dj-assist** | TODO one-line description | [dj-assist →](https://github.com/pavelzag/dj-assist) |
+</script>
+
+<!-- ===== OPTION 3 ===== -->
+<script type="text/plain" id="m3" data-name="3 · full dashboard" data-desc="Everything: typing-animation tagline, htop, link badges, project table, and GitHub stat cards themed to match. Most 'finished' look, but uses third-party image services.">
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1200&color=3FB950&width=520&lines=%24+whoami;pavelzag+%E2%80%94+SWE+%2F+DevOps+%2F+Security;%24+nice+-n+-20+watchmen)](https://pavelzagalsky.com)
+
+```text
+@@HTOP@@
+```
+
+[![Website](https://img.shields.io/badge/pavelzagalsky.com-161b22?style=for-the-badge&logo=googlechrome&logoColor=3fb950)](https://pavelzagalsky.com)
+[![LinkedIn](https://img.shields.io/badge/linkedin-161b22?style=for-the-badge&logo=linkedin&logoColor=3fb950)](https://linkedin.com/in/TODO)
+![Views](https://komarev.com/ghpvc/?username=pavelzag&style=for-the-badge&color=161b22&labelColor=161b22)
+
+## `$ ls ~/projects`
+
+| Process | What it does | Link |
+|---|---|---|
+| **watchmen** | TODO one-line description | [watchmen →](https://TODO-watchmen-url) |
+| **theinsite** | TODO one-line description | [theinsite →](https://TODO-theinsite-url) |
+| **emanc.io** | TODO one-line description | [emanc.io →](https://emanc.io) |
+| **dj-assist** | TODO one-line description | [dj-assist →](https://github.com/pavelzag/dj-assist) |
+
+## `$ git stats`
+
+<p>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=pavelzag&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavelzag&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=3fb950" />
+</p>
+</script>
+
+<!-- ===== PREVIEW PIECES ===== -->
+<template id="p-badges"><div class="badges"><span class="badge">pavelzagalsky.com</span><span class="badge">watchmen</span><span class="badge">theinsite</span><span class="badge">emanc.io</span></div></template>
+<template id="p-badges2"><div class="badges"><span class="badge">pavelzagalsky.com</span></div></template>
+<template id="p-badges3"><div class="badges"><span class="badge">pavelzagalsky.com</span><span class="badge">views 1,234</span></div></template>
+<template id="p-table"><h2><code>$ ls ~/projects</code></h2><table><tr><th>Process</th><th>What it does</th><th>Link</th></tr>
+<tr><td><b>watchmen</b></td><td>Cloud security posture, compliance and live threat tracing for AWS &amp; GCP.</td><td><a>watchmen →</a></td></tr>
+<tr><td><b>theinsite</b></td><td>Website renovation that makes your content readable by AI and search.</td><td><a>theinsite →</a></td></tr>
+<tr><td><b>emanc.io</b></td><td>Packs your entire website's content in one pass, so you can take it anywhere.</td><td><a>emanc.io →</a></td></tr>
+<tr><td><b>dj-assist</b></td><td>macOS library tool for DJs: BPM/key analysis and smarter sets.</td><td><a>dj-assist →</a></td></tr>
+</table></template>
+<template id="p-typing"><div class="typing">$ whoami</div></template>
+<template id="p-cards"><h2><code>$ git stats</code></h2><div class="cards">
+<div class="card"><h4>pavelzag's GitHub Stats</h4><div class="row"><span>Total Stars</span><b>—</b></div><div class="row"><span>Commits (this year)</span><b>—</b></div><div class="row"><span>PRs</span><b>—</b></div><div class="row"><span>Issues</span><b>—</b></div></div>
+<div class="card"><h4>Most Used Languages</h4><div class="lang"><i style="width:45%;background:#3178c6"></i><i style="width:30%;background:#3572A5"></i><i style="width:15%;background:#00ADD8"></i><i style="width:10%;background:#89e051"></i></div><small style="color:var(--mute)">TypeScript · Python · Go · Shell (real numbers once live)</small></div></div></template>
+
+<script>
+const main=document.getElementById('main'),tabs=document.getElementById('tabs');
+const T=id=>document.getElementById(id).textContent.replace(/^\n/,'');
+const htop=T('htop').replace(/\n+$/,'');
+const md=id=>T(id).replace('@@HTOP@@',htop).replace(/\n+$/,'')+'\n';
+const tpl=id=>document.getElementById(id).innerHTML;
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const view={
+ m1:()=>`<pre>${esc(htop)}</pre>${tpl('p-badges')}`,
+ m2:()=>`<pre>${esc(htop)}</pre>${tpl('p-badges2')}${tpl('p-table')}`,
+ m3:()=>`${tpl('p-typing')}<pre>${esc(htop)}</pre>${tpl('p-badges3')}${tpl('p-table')}${tpl('p-cards')}`
+};
+['m1','m2','m3'].forEach((id,i)=>{
+  const el=document.getElementById(id);
+  const s=document.createElement('section');s.className='v';
+  s.innerHTML=`<p class="meta">${el.dataset.desc}</p>
+  <div class="warn"><b>Placeholders to fill in:</b> I only know <code>pavelzagalsky.com</code>. Replace every <code>TODO-…-url</code>, the LinkedIn handle, the project descriptions, and check the <code>emanc.io</code> and <code>dj-assist</code> links.</div>
+  <div class="frame"><div class="bar"><span>README.md preview</span><button class="copy">Copy markdown</button></div><div class="gh">${view[id]()}</div></div>
+  <details><summary>Show markdown</summary><pre class="src"></pre></details>`;
+  s.querySelector('.src').textContent=md(id);
+  const b=s.querySelector('.copy');b.onclick=async()=>{await navigator.clipboard.writeText(md(id));b.textContent='Copied!';setTimeout(()=>b.textContent='Copy markdown',1200)};
+  main.appendChild(s);
+  const t=document.createElement('button');t.textContent=el.dataset.name;t.onclick=()=>show(i);tabs.appendChild(t);
+});
+function show(i){[...main.children].forEach((c,j)=>c.classList.toggle('on',i===j));[...tabs.children].forEach((c,j)=>c.classList.toggle('on',i===j));history.replaceState(null,'','#'+(i+1))}
+show(Math.max(0,(parseInt(location.hash.slice(1))||1)-1));
+</script>
+</body>
+</html>
