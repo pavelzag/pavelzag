@@ -1,23 +1,17 @@
-<div align="center">
-
 ```text
-  pavelzag@github  ::  Carbon Based Agent v4.0.1
-  Software Engineer / DevOps / Security Expert  |  zsh  |  VSCode
+ TS [|||||||||||||||||||||||||||| 90.0%]  pavelzag@github
+ Py [|||||||||||||||||||||||||||  80.0%]  Carbon Based Agent v4.0.1
+ Go [||||||||||||||||||||         60.0%]  Role:   SWE / DevOps / Security
+ Mem[||||||||||||||||||||||||||||100.0%]  Shell:  zsh   Editor: VSCode
+ Hyd[||||||||||||||||||||||||||||100.0%]  Langs:  TypeScript, Python, Go
 
-  TypeScript [|||||||||||||||||||||||||||   ]  90%
-  Python     [||||||||||||||||||||||||      ]  80%
-  Go         [||||||||||||||||||            ]  60%
-  Caffeine   [||||||||||||||||||||||||||||||] 100%
-  Hydration  [||||||||||||||||||||||||||||||] 100%
+  PID USER      S  CPU% MEM%   TIME+  COMMAND
+    1 pavelzag  R  42.0 18.1 30y05:12  watchmen
+    2 pavelzag  R  31.5 12.4 02y11:48  emanc.io
+    3 pavelzag  R  17.2  9.8 01y03:07  dj-assist
+    4 pavelzag  S   9.3  6.0 00y00:42  some-other-shit
+    5 pavelzag  S   0.3  0.1 30y00:01  zsh  (VSCode attached)
+    6 pavelzag  S   0.0  0.0 00y00:00  ask-me --about beatmatching, SE-Asia-food
 
-    PID USER      CPU%  MEM%  COMMAND
-   0001 pavelzag  42.0  18.1  watchmen
-   0002 pavelzag  31.5  12.4  emanc.io
-   0003 pavelzag  17.2   9.8  dj-assist
-   0004 pavelzag   9.3   6.0  some-other-shit
-   0005 pavelzag   0.0   0.1  zsh  (VSCode attached)
-
-  F1 Help   F6 Ask me about: Beatmatching, best cuisine in SE Asia   F10 Quit
+F1Help  F2Setup  F3Search  F4Filter  F5Tree  F6SortBy  F9Kill  F10Quit
 ```
-
-</div>
